@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List & Catatan Harian</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- HALAMAN PEMBUKA (WELCOME SCREEN) -->
+    <section id="welcome-screen" class="welcome-screen">
+      <div class="welcome-badge">Catatan Harian</div>
+      <h1 class="hello-title">Hello! 👋</h1>
+      <p class="welcome-text">
+        Selamat datang di ruang produktivitas harianmu. Catat rencana, atur prioritas, dan selesaikan tugas satu per satu dengan lebih teratur.
+      </p>
+      <button id="start-btn" class="primary-btn">Mulai Mencatat</button>
+    </section>
+
+    <!-- HALAMAN UTAMA APLIKASI TO-DO LIST -->
+    <section id="app-screen" class="app-screen hidden">
+      <div class="app-header">
+        <h2>Daftar Tugas Harian</h2>
+        <button id="back-btn" class="text-btn" title="Kembali ke beranda">Beranda</button>
+      </div>
+
+      <form id="todo-form" class="input-group">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Tulis tugas baru..."
+          required
+        />
+        <button type="submit" class="primary-btn">Tambah</button>
+      </form>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="active">Belum Selesai</button>
+        <button class="filter-btn" data-filter="completed">Selesai</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+
+      <div class="footer">
+        <span id="task-count">0 tugas tersisa</span>
+        <button id="clear-completed" type="button">Hapus yang Selesai</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
